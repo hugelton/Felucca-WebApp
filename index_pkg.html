@@ -49,6 +49,7 @@
 <body>
 <main>
   <header><h1>Felucca</h1><button class="lang" id="lang"></button></header>
+  <p class="card small" id="fune"><span data-t="funeA"></span> <a href="https://github.com/hugelton/Fune" target="_blank" rel="noopener">Fune</a><span data-t="funeB"></span> <a href="https://hugelton.com/fune/install/" target="_blank" rel="noopener" data-t="funeInstall"></a></p>
   <section class="card">
   <p data-t="intro"></p>
   <p data-t="warn"></p>
@@ -84,6 +85,7 @@
 const $ = (id) => document.getElementById(id);
 const TEXT = {
   ja: {
+    funeA: "Felucca 1.x はレガシー版（バグ修正のみ）です。公式な後継は ", funeB: "（複数のプラットフォームで動く小さな音楽スタジオ）。Felucca の曲・プリセット・プラグインは Fune では使えません。", funeInstall: "Fune のインストーラー",
     intro: "FM-1 を USB で接続してください。（Chrome か Edge で使えます）",
     warn: "書き込み中は USB を抜かないでください。",
     install: "インストール", other: "English",
@@ -118,6 +120,7 @@ const TEXT = {
     license: "GPL-3.0、無保証。ソース:",
   },
   en: {
+    funeA: "Felucca 1.x is now Legacy (bug fixes only). Its official successor is ", funeB: ", a small music studio for multiple platforms. Felucca songs, presets and plugins do not carry over to Fune.", funeInstall: "Fune installer",
     intro: "Connect the FM-1 by USB. (Works in Chrome or Edge.)",
     warn: "Do not unplug the USB cable while writing.",
     install: "Install", other: "日本語",
